@@ -54,6 +54,38 @@ var Skins = []Skin{
 		Spark: [3]uint32{0xFFA98F, 0xFFD08A, 0xE080B4},
 		Glow:  0xFFB07A,
 	},
+	{
+		Key:   "crimson",
+		Name:  "Crimson",
+		Blurb: "blood red and ember orange, hard and hot",
+		Rings: [3]uint32{0xFF1744, 0xFF6A3D, 0xFFC247},
+		Spark: [3]uint32{0xFF6B85, 0xFF9F7A, 0xFFE08A},
+		Glow:  0xFF4A5E,
+	},
+	{
+		Key:   "toxic",
+		Name:  "Toxic",
+		Blurb: "acid green and lime, radioactive",
+		Rings: [3]uint32{0x39FF14, 0xB6FF3B, 0x00E5A0},
+		Spark: [3]uint32{0x8CFF73, 0xD9FF8A, 0x7DF5CF},
+		Glow:  0x5BFF3A,
+	},
+	{
+		Key:   "aura",
+		Name:  "Aura",
+		Blurb: "deep violet and electric blue glow",
+		Rings: [3]uint32{0xA855F7, 0x6366F1, 0x22D3EE},
+		Spark: [3]uint32{0xC99BFA, 0x9EA2F6, 0x86E7F4},
+		Glow:  0x8B5CF6,
+	},
+	{
+		Key:   "gold",
+		Name:  "Gold",
+		Blurb: "molten gold and white heat",
+		Rings: [3]uint32{0xFFB400, 0xFFD966, 0xFFF4C2},
+		Spark: [3]uint32{0xFFD24D, 0xFFE699, 0xFFF9DD},
+		Glow:  0xFFC933,
+	},
 }
 
 // Draw paints every live ripple and spark onto the canvas. cx, cy and size

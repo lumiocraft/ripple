@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0 - 2026-11-30
+
+- Four darker, bolder palettes: Crimson, Toxic, Aura and Gold. Nine colour styles now.
+
 ## 1.1.0 - 2026-11-30
 
 - New Ocean palette: teal, sky and sea glass.

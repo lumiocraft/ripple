@@ -24,11 +24,11 @@
 
 - **A ripple wherever you click.** Left or right button, anywhere on the primary screen: a ring expands from the cursor and fades, with a handful of sparks thrown out and pulled down by gravity.
 - **Your click still works.** The overlay is click-through: it never takes the click, never steals focus and never sits in your way.
-- **Five colour styles.** Pastel, Neon, Ink, Ocean and Sunset, all original palettes.
+- **Nine colour styles.** From soft Pastel and Ocean to dark, hot ones: Crimson, Toxic, Aura and Gold, plus Neon, Ink and Sunset. All original palettes.
 - **Four sizes.** Tiny to Large, for people who want a hint of it or the whole show.
 - **Costs nothing when idle.** It only redraws while ripples are alive; with no clicks there is nothing to render.
 
-<p align="center"><img src="assets/palettes.png" alt="Pastel, Neon, Ink, Ocean and Sunset palettes" width="760"></p>
+<p align="center"><img src="assets/palettes.png" alt="All nine palettes: Pastel, Neon, Ink, Ocean, Sunset, Crimson, Toxic, Aura and Gold" width="760"></p>
 
 ## The styles
 
@@ -39,6 +39,10 @@
 | **Ink** | quiet charcoal and slate, for when colour is too loud |
 | **Sunset** | coral, amber and plum |
 | **Ocean** | teal, sky and sea glass |
+| **Crimson** | blood red and ember orange, hard and hot |
+| **Toxic** | acid green and lime, radioactive |
+| **Aura** | deep violet and electric blue glow |
+| **Gold** | molten gold and white heat |
 
 Right-click the tray icon to switch style, change the size (Tiny / Small / Medium / Large), pause it, or start it with Windows.
 
