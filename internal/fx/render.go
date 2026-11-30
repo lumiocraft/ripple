@@ -39,6 +39,14 @@ var Skins = []Skin{
 		Glow:  0x9AA3B5,
 	},
 	{
+		Key:   "ocean",
+		Name:  "Ocean",
+		Blurb: "teal, sky and sea glass",
+		Rings: [3]uint32{0x2FD6C3, 0x5FB8FF, 0x9BE8D8},
+		Spark: [3]uint32{0x8DF3E6, 0xA9D6FF, 0xC8F5EC},
+		Glow:  0x6FE3D6,
+	},
+	{
 		Key:   "sunset",
 		Name:  "Sunset",
 		Blurb: "coral, amber and plum",

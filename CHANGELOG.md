@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 - 2026-11-30
+
+- New Ocean palette: teal, sky and sea glass.
+- Five colour styles now: Pastel, Neon, Ink, Ocean and Sunset.
+
 ## 1.0.0 - 2026-11-30
 
 First release.
