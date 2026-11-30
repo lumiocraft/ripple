@@ -8,7 +8,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/botyoiu852/lumio-ripple/internal/fx"
+	"github.com/lumiocraft/lumio-ripple/internal/fx"
 )
 
 var version = "dev"

@@ -19,7 +19,7 @@ import (
 	"golang.org/x/sys/windows"
 	"golang.org/x/sys/windows/registry"
 
-	"github.com/botyoiu852/lumio-ripple/internal/fx"
+	"github.com/lumiocraft/lumio-ripple/internal/fx"
 )
 
 var (
@@ -126,7 +126,7 @@ const (
 	timerID    = 1
 	runKeyPath = `Software\Microsoft\Windows\CurrentVersion\Run`
 	runValue   = "LumioRipple"
-	repoURL    = "https://github.com/botyoiu852/lumio-ripple"
+	repoURL    = "https://github.com/lumiocraft/lumio-ripple"
 
 	baseSize  = 100.0
 	vkLButton = 0x01

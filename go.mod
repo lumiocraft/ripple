@@ -1,4 +1,4 @@
-module github.com/botyoiu852/lumio-ripple
+module github.com/lumiocraft/lumio-ripple
 
 go 1.22
 

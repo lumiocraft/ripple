@@ -75,14 +75,14 @@ No installer, no admin rights, no background service, no account. Delete the fol
 
 Click effects on Windows are either ancient paid cursor packs, or part of a big suite that wants a driver and a subscription. Ripple is one native exe under 3 MB that does one thing: a nice ring where you clicked. It is click-through, so unlike cursor trails it cannot make you miss a button, and it is idle when you are, so it does not show up in your fan curve.
 
-If you want a companion instead of an effect, try [Lumio PawPal](https://github.com/botyoiu852/lumio-pawpal) (a cat that follows your cursor), [Lumio Squish](https://github.com/botyoiu852/lumio-squish) (a blob you can throw) or [Lumio Perch](https://github.com/botyoiu852/lumio-perch) (a bird that sits on your active window).
+If you want a companion instead of an effect, try [Lumio PawPal](https://github.com/lumiocraft/lumio-pawpal) (a cat that follows your cursor), [Lumio Squish](https://github.com/lumiocraft/lumio-squish) (a blob you can throw) or [Lumio Perch](https://github.com/lumiocraft/lumio-perch) (a bird that sits on your active window).
 
 ## Build it yourself
 
 You need [Go](https://go.dev/dl/) 1.22 or newer.
 
 ```sh
-git clone https://github.com/botyoiu852/lumio-ripple.git
+git clone https://github.com/lumiocraft/lumio-ripple.git
 cd lumio-ripple
 go test ./...
 GOOS=windows GOARCH=amd64 go build -ldflags "-s -w -H=windowsgui" -o lumio-ripple.exe ./cmd/lumio-ripple
