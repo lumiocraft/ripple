@@ -5,6 +5,13 @@
 <h1 align="center">Lumio Ripple</h1>
 
 <p align="center">
+[![CI](https://github.com/lumiocraft/lumio-ripple/actions/workflows/ci.yml/badge.svg)](https://github.com/lumiocraft/lumio-ripple/actions/workflows/ci.yml)
+  [![Release](https://img.shields.io/github/v/release/lumiocraft/lumio-ripple)](https://github.com/lumiocraft/lumio-ripple/releases/latest)
+  [![License: MIT](https://img.shields.io/github/license/lumiocraft/lumio-ripple)](LICENSE)
+  ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d6)
+</p>
+
+<p align="center">
   Every click leaves a soft ripple and a scatter of sparks on your screen.<br>
   It draws on top of everything, and the click still lands where you aimed it.<br>
   One small exe. No Java, no installer, no account, no network.
@@ -48,13 +55,15 @@ Right-click the tray icon to switch style, change the size (Tiny / Small / Mediu
 
 ## Install
 
-1. Open the [latest release](../../releases/latest) and download `LumioRipple-1.0.0-windows-x64.zip` (`arm64` for Windows on ARM).
+1. Open the [latest release](../../releases/latest) and download `lumio-ripple-1.2.0-windows-amd64.zip` (`arm64` for Windows on ARM).
 2. Unzip it anywhere and double-click `lumio-ripple.exe`.
 3. Click something. A little icon appears in the tray.
 
 No installer, no admin rights, no background service, no account. Delete the folder to remove it (use **Quit** in the tray menu first, and turn off **Start with Windows** if you enabled it).
 
 > Windows SmartScreen may say "Windows protected your PC" because the file is new and not code-signed (signing costs money this project does not have). Choose **More info**, then **Run anyway**. You can also [build it yourself](#build-it-yourself) and read every line first.
+
+Every release has a `SHA256SUMS.txt`. To check your download, run `Get-FileHash lumio-ripple-1.2.0-windows-amd64.zip` in PowerShell and compare it with the matching line.
 
 ## Use
 
