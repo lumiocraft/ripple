@@ -22,7 +22,7 @@ func main() {
 	var (
 		showVersion = flag.Bool("version", false, "print the version and exit")
 		scale       = flag.Float64("scale", 0, "effect size override (0.7 small, 1 medium, 1.5 large)")
-		skinKey     = flag.String("theme", "", "colour style to start with (pastel, neon, ink, ocean, sunset, crimson, toxic, aura, gold)")
+		skinKey     = flag.String("theme", "", "colour style to start with (pastel, neon, ink, moss, sunset, crimson, toxic, clay, gold)")
 		selftest    = flag.Bool("selftest", false, "run a short self-test of the effects and the overlay, then exit")
 		makeGIF     = flag.Bool("gif", false, "render the demo GIF and palette sheet into assets/ and exit")
 	)

@@ -31,31 +31,31 @@
 
 - **A ripple wherever you click.** Left or right button, anywhere on the primary screen: a ring expands from the cursor and fades, with a handful of sparks thrown out and pulled down by gravity.
 - **Your click still works.** The overlay is click-through: it never takes the click, never steals focus and never sits in your way.
-- **Nine colour styles.** From soft Pastel and Ocean to dark, hot ones: Crimson, Toxic, Aura and Gold, plus Neon, Ink and Sunset. All original palettes.
+- **Nine colour styles.** From soft Pastel and Moss to hot ones: Crimson, Toxic, Clay and Gold, plus Neon, Ink and Sunset. All original palettes, all warm.
 - **Four sizes.** Tiny to Large, for people who want a hint of it or the whole show.
 - **Costs nothing when idle.** It only redraws while ripples are alive; with no clicks there is nothing to render.
 
-<p align="center"><img src="assets/palettes.png" alt="All nine palettes: Pastel, Neon, Ink, Ocean, Sunset, Crimson, Toxic, Aura and Gold" width="760"></p>
+<p align="center"><img src="assets/palettes.png" alt="All nine palettes: Pastel, Neon, Ink, Moss, Sunset, Crimson, Toxic, Clay and Gold" width="760"></p>
 
 ## The styles
 
 | Style | What it is |
 |---|---|
-| **Pastel** | soft peach, lilac and mint (default) |
-| **Neon** | cyan, magenta and lime |
-| **Ink** | quiet charcoal and slate, for when colour is too loud |
-| **Sunset** | coral, amber and plum |
-| **Ocean** | teal, sky and sea glass |
+| **Pastel** | soft peach, butter and sage (default) |
+| **Neon** | orange, yellow and lime on dark |
+| **Ink** | quiet charcoal and stone, for when colour is too loud |
+| **Sunset** | coral, amber and rose |
+| **Moss** | moss, olive and sage |
 | **Crimson** | blood red and ember orange, hard and hot |
 | **Toxic** | acid green and lime, radioactive |
-| **Aura** | deep violet and electric blue glow |
+| **Clay** | terracotta, sand and brick |
 | **Gold** | molten gold and white heat |
 
 Right-click the tray icon to switch style, change the size (Tiny / Small / Medium / Large), pause it, or start it with Windows.
 
 ## Install
 
-1. Open the [latest release](../../releases/latest) and download `lumio-ripple-1.2.0-windows-amd64.zip` (`arm64` for Windows on ARM).
+1. Open the [latest release](../../releases/latest) and download `lumio-ripple-1.2.1-windows-amd64.zip` (`arm64` for Windows on ARM).
 2. Unzip it anywhere and double-click `lumio-ripple.exe`.
 3. Click something. A little icon appears in the tray.
 
@@ -63,7 +63,7 @@ No installer, no admin rights, no background service, no account. Delete the fol
 
 > Windows SmartScreen may say "Windows protected your PC" because the file is new and not code-signed (signing costs money this project does not have). Choose **More info**, then **Run anyway**. You can also [build it yourself](#build-it-yourself) and read every line first.
 
-Every release has a `SHA256SUMS.txt`. To check your download, run `Get-FileHash lumio-ripple-1.2.0-windows-amd64.zip` in PowerShell and compare it with the matching line.
+Every release has a `SHA256SUMS.txt`. To check your download, run `Get-FileHash lumio-ripple-1.2.1-windows-amd64.zip` in PowerShell and compare it with the matching line.
 
 ## Use
 

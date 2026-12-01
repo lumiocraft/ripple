@@ -271,14 +271,7 @@ func (a *app) saveConfig() {
 
 func u16(s string) *uint16 { p, _ := windows.UTF16PtrFromString(s); return p }
 
-func skinIndex(key string) int {
-	for i, s := range fx.Skins {
-		if s.Key == key {
-			return i
-		}
-	}
-	return 0
-}
+func skinIndex(key string) int { return fx.SkinIndex(key) }
 
 // Run starts the bird and blocks until the user quits.
 func Run(version string, opts Options) error {
