@@ -84,7 +84,7 @@ Every release has a `SHA256SUMS.txt`. To check your download, run `Get-FileHash 
 
 Click effects on Windows are either ancient paid cursor packs, or part of a big suite that wants a driver and a subscription. Ripple is one native exe under 3 MB that does one thing: a nice ring where you clicked. It is click-through, so unlike cursor trails it cannot make you miss a button, and it is idle when you are, so it does not show up in your fan curve.
 
-If you want a companion instead of an effect, try [Lumio PawPal](https://github.com/lumiocraft/lumio-pawpal) (a cat that follows your cursor), [Lumio Squish](https://github.com/lumiocraft/lumio-squish) (a blob you can throw) or [Lumio Perch](https://github.com/lumiocraft/lumio-perch) (a bird that sits on your active window).
+If you want a companion instead of an effect, try [PawPal](https://github.com/lumiocraft/pawpal) (a cat that follows your cursor), [Squish](https://github.com/lumiocraft/squish) (a blob you can throw) or [Perch](https://github.com/lumiocraft/perch) (a bird that sits on your active window).
 
 ## Build it yourself
 
