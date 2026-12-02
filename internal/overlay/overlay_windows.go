@@ -584,7 +584,7 @@ func (a *app) showMenu() {
 	add := func(m uintptr, flags uintptr, id uintptr, text string) {
 		pAppendMenu.Call(m, flags, id, uintptr(unsafe.Pointer(u16(text))))
 	}
-	add(menu, mfString|mfGrayed, 0, "Lumio Perch "+a.version)
+	add(menu, mfString|mfGrayed, 0, "Ripple "+a.version)
 	add(menu, mfSeparator, 0, "")
 	for i, s := range fx.Skins {
 		f := uintptr(mfString)
