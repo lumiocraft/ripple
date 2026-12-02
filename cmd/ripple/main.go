@@ -48,6 +48,11 @@ func main() {
 		fmt.Println("selftest ok: effects and overlay frames")
 		return
 	}
+	if *scale != 0 && (*scale < 0.7 || *scale > 1.5) {
+		fmt.Fprintln(os.Stderr, "ripple: -scale must be between 0.7 and 1.5 (0 uses your saved size)")
+		os.Exit(2)
+	}
+
 	if err := runOverlay(version, options{Scale: *scale, Skin: *skinKey}); err != nil {
 		fmt.Fprintln(os.Stderr, "ripple:", err)
 		os.Exit(1)
