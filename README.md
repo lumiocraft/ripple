@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="assets/demo.gif" alt="Lumio Ripple: soft rings and sparks spreading from each click on the desktop" width="360">
+  <img src="assets/demo.gif" alt="Ripple: soft rings and sparks spreading from each click on the desktop" width="360">
 </p>
 
-<h1 align="center">Lumio Ripple</h1>
+<h1 align="center">Ripple</h1>
 
 <p align="center">
-  <a href="https://github.com/lumiocraft/lumio-ripple/actions/workflows/ci.yml"><img src="https://github.com/lumiocraft/lumio-ripple/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/lumiocraft/lumio-ripple/releases/latest"><img src="https://img.shields.io/github/v/release/lumiocraft/lumio-ripple?color=555555" alt="Release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/lumiocraft/lumio-ripple?color=555555" alt="License: MIT"></a>
+  <a href="https://github.com/lumiocraft/ripple/actions/workflows/ci.yml"><img src="https://github.com/lumiocraft/ripple/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/lumiocraft/ripple/releases/latest"><img src="https://img.shields.io/github/v/release/lumiocraft/ripple?color=555555" alt="Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/lumiocraft/ripple?color=555555" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-555555" alt="Platform">
 </p>
 
@@ -55,15 +55,15 @@ Right-click the tray icon to switch style, change the size (Tiny / Small / Mediu
 
 ## Install
 
-1. Open the [latest release](../../releases/latest) and download `lumio-ripple-1.2.1-windows-amd64.zip` (`arm64` for Windows on ARM).
-2. Unzip it anywhere and double-click `lumio-ripple.exe`.
+1. Open the [latest release](../../releases/latest) and download `ripple-1.2.1-windows-amd64.zip` (`arm64` for Windows on ARM).
+2. Unzip it anywhere and double-click `ripple.exe`.
 3. Click something. A little icon appears in the tray.
 
 No installer, no admin rights, no background service, no account. Delete the folder to remove it (use **Quit** in the tray menu first, and turn off **Start with Windows** if you enabled it).
 
 > Windows SmartScreen may say "Windows protected your PC" because the file is new and not code-signed (signing costs money this project does not have). Choose **More info**, then **Run anyway**. You can also [build it yourself](#build-it-yourself) and read every line first.
 
-Every release has a `SHA256SUMS.txt`. To check your download, run `Get-FileHash lumio-ripple-1.2.1-windows-amd64.zip` in PowerShell and compare it with the matching line.
+Every release has a `SHA256SUMS.txt`. To check your download, run `Get-FileHash ripple-1.2.1-windows-amd64.zip` in PowerShell and compare it with the matching line.
 
 ## Use
 
@@ -91,13 +91,13 @@ If you want a companion instead of an effect, try [Lumio PawPal](https://github.
 You need [Go](https://go.dev/dl/) 1.22 or newer.
 
 ```sh
-git clone https://github.com/lumiocraft/lumio-ripple.git
-cd lumio-ripple
+git clone https://github.com/lumiocraft/ripple.git
+cd ripple
 go test ./...
-GOOS=windows GOARCH=amd64 go build -ldflags "-s -w -H=windowsgui" -o lumio-ripple.exe ./cmd/lumio-ripple
+GOOS=windows GOARCH=amd64 go build -ldflags "-s -w -H=windowsgui" -o ripple.exe ./cmd/ripple
 ```
 
-On Windows, `.\build.ps1` builds both architectures and a zip. `go run ./cmd/lumio-ripple --gif` regenerates the README images on any OS (no window needed).
+On Windows, `.\build.ps1` builds both architectures and a zip. `go run ./cmd/ripple --gif` regenerates the README images on any OS (no window needed).
 
 ## How it works
 

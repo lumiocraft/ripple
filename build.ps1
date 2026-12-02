@@ -6,11 +6,11 @@ go test ./...
 New-Item -ItemType Directory -Force dist | Out-Null
 foreach ($arch in 'amd64','arm64') {
   $env:GOOS = 'windows'; $env:GOARCH = $arch
-  go build -trimpath -ldflags "-s -w -H=windowsgui -X main.version=$v" -o "dist/lumio-ripple.exe" ./cmd/lumio-ripple
-  $dir = "dist/lumio-ripple-$v-windows-$arch"
+  go build -trimpath -ldflags "-s -w -H=windowsgui -X main.version=$v" -o "dist/ripple.exe" ./cmd/ripple
+  $dir = "dist/ripple-$v-windows-$arch"
   New-Item -ItemType Directory -Force $dir | Out-Null
-  Move-Item -Force dist/lumio-ripple.exe "$dir/lumio-ripple.exe"
+  Move-Item -Force dist/ripple.exe "$dir/ripple.exe"
   Copy-Item README.md, LICENSE $dir
-  Compress-Archive -Force -Path "$dir/*" -DestinationPath "dist/lumio-ripple-$v-windows-$arch.zip"
+  Compress-Archive -Force -Path "$dir/*" -DestinationPath "dist/ripple-$v-windows-$arch.zip"
 }
-Write-Host "Built dist/lumio-ripple-$v-windows-amd64.zip and arm64.zip"
+Write-Host "Built dist/ripple-$v-windows-amd64.zip and arm64.zip"

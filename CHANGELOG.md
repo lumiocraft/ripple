@@ -8,7 +8,7 @@ Colour patch. No new features; effects and click-through behaviour are unchanged
 - Pastel, Neon, Ink and Toxic lose their lilac, cyan, slate and teal colours (peach/butter/sage, orange/yellow/lime, charcoal/stone, acid green/lime).
 - The palette field `Glow` is now `Dot` (the centre dot on the sheet). The soft coloured disc behind each ring is gone. A ring now has a bright core and sparks only.
 - Ink uses lighter stone tones (it was near-invisible on a dark desktop).
-- README images are drawn on a warm dark desktop (#2A2724) so the palest rings and sparks stay visible, and are re-rendered with `go run ./cmd/lumio-ripple --gif`. The GIF uses a palette built from its own frames instead of the stock web palette.
+- README images are drawn on a warm dark desktop (#2A2724) so the palest rings and sparks stay visible, and are re-rendered with `go run ./cmd/ripple --gif`. The GIF uses a palette built from its own frames instead of the stock web palette.
 - New tests: no style may use a hue between 160 and 305 degrees, legacy style keys map correctly, the GIF palette has no cold colours.
 
 ## 1.2.0 - 2026-11-30

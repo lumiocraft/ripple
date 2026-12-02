@@ -19,7 +19,7 @@ import (
 	"golang.org/x/sys/windows"
 	"golang.org/x/sys/windows/registry"
 
-	"github.com/lumiocraft/lumio-ripple/internal/fx"
+	"github.com/lumiocraft/ripple/internal/fx"
 )
 
 var (
@@ -126,7 +126,7 @@ const (
 	timerID    = 1
 	runKeyPath = `Software\Microsoft\Windows\CurrentVersion\Run`
 	runValue   = "LumioRipple"
-	repoURL    = "https://github.com/lumiocraft/lumio-ripple"
+	repoURL    = "https://github.com/lumiocraft/ripple"
 
 	baseSize  = 100.0
 	vkLButton = 0x01
@@ -365,7 +365,7 @@ func (a *app) init() error {
 	}
 	hwnd, _, e := pCreateWindowEx.Call(
 		wsExLayered|wsExTopmost|wsExToolWindow|wsExNoActivate|wsExTransparent,
-		uintptr(unsafe.Pointer(cls)), uintptr(unsafe.Pointer(u16("Lumio Ripple"))), wsPopup,
+		uintptr(unsafe.Pointer(cls)), uintptr(unsafe.Pointer(u16("Ripple"))), wsPopup,
 		0, 0, uintptr(a.w), uintptr(a.h), 0, 0, inst, 0)
 	if hwnd == 0 {
 		return fmt.Errorf("CreateWindowEx: %w", e)
@@ -662,7 +662,7 @@ func (a *app) setScale(scale float64) {
 func (a *app) trayData() notifyIconData {
 	nd := notifyIconData{Hwnd: a.hwnd, ID: 1, Flags: nifMessage | nifIcon | nifTip, CallbackMessage: trayMsg, Icon: a.icon}
 	nd.Size = uint32(unsafe.Sizeof(nd))
-	tip, _ := windows.UTF16FromString("Lumio Ripple")
+	tip, _ := windows.UTF16FromString("Ripple")
 	copy(nd.Tip[:], tip)
 	return nd
 }

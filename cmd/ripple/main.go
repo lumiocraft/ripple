@@ -1,4 +1,4 @@
-// Command lumio-ripple draws a soft ripple and a few sparks wherever you
+// Command ripple draws a soft ripple and a few sparks wherever you
 // click, on top of everything, without ever getting in the way of the click.
 package main
 
@@ -8,7 +8,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/lumiocraft/lumio-ripple/internal/fx"
+	"github.com/lumiocraft/ripple/internal/fx"
 )
 
 var version = "dev"
@@ -29,7 +29,7 @@ func main() {
 	flag.Parse()
 
 	if *showVersion {
-		fmt.Println("lumio-ripple", version)
+		fmt.Println("ripple", version)
 		return
 	}
 	if *makeGIF {
@@ -49,7 +49,7 @@ func main() {
 		return
 	}
 	if err := runOverlay(version, options{Scale: *scale, Skin: *skinKey}); err != nil {
-		fmt.Fprintln(os.Stderr, "lumio-ripple:", err)
+		fmt.Fprintln(os.Stderr, "ripple:", err)
 		os.Exit(1)
 	}
 }
