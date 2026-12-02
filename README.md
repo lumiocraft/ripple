@@ -124,3 +124,7 @@ MIT, see [LICENSE](LICENSE). The effects are original, drawn in code by this pro
   <a href="https://www.redbubble.com/people/LumioDesignsCo/shop">Redbubble</a> &middot;
   <a href="https://ko-fi.com/lumiostudio">Ko-fi</a>
 </p>
+
+---
+
+Made by Lumiocraft - https://github.com/lumiocraft
