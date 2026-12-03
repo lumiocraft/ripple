@@ -20,6 +20,7 @@ import (
 	"golang.org/x/sys/windows/registry"
 
 	"github.com/lumiocraft/ripple/internal/fx"
+	"github.com/lumiocraft/ripple/internal/migrate"
 )
 
 var (
@@ -125,7 +126,8 @@ const (
 	trayMsg    = wmApp + 1
 	timerID    = 1
 	runKeyPath = `Software\Microsoft\Windows\CurrentVersion\Run`
-	runValue   = "LumioRipple"
+	runValue   = "Ripple"
+	oldRunValue = "LumioRipple" // written by versions before the rename
 	repoURL    = "https://github.com/lumiocraft/ripple"
 
 	baseSize  = 100.0
@@ -202,7 +204,7 @@ type Options struct {
 	Skin  string
 }
 
-// Config lives in %AppData%\Lumio\Ripple\config.json.
+// Config lives in %AppData%\Ripple\config.json.
 type Config struct {
 	Skin  string  `json:"skin,omitempty"`
 	Scale float64 `json:"scale,omitempty"`
@@ -243,10 +245,20 @@ func cfgPath() string {
 	if err != nil {
 		dir = os.TempDir()
 	}
+	return filepath.Join(dir, "Ripple", "config.json")
+}
+
+// oldCfgPath is where versions before the rename kept the settings.
+func oldCfgPath() string {
+	dir, err := os.UserConfigDir()
+	if err != nil {
+		dir = os.TempDir()
+	}
 	return filepath.Join(dir, "Lumio", "Ripple", "config.json")
 }
 
 func (a *app) loadConfig() {
+	_, _ = migrate.CopyOnce(oldCfgPath(), cfgPath())
 	a.cfg = Config{Scale: 1.0, Skin: fx.Skins[0].Key, Inset: 90}
 	if b, err := os.ReadFile(cfgPath()); err == nil {
 		_ = json.Unmarshal(b, &a.cfg)
@@ -279,7 +291,7 @@ func Run(version string, opts Options) error {
 	defer runtime.UnlockOSThread()
 
 	pSetProcessDPIAware.Call()
-	name := u16(`Local\LumioRippleSingleton`)
+	name := u16(`Local\RippleSingleton`)
 	h, _, err := pCreateMutex.Call(0, 0, uintptr(unsafe.Pointer(name)))
 	if h == 0 {
 		return fmt.Errorf("mutex: %w", err)
@@ -558,8 +570,27 @@ func (a *app) autorunOn() bool {
 		return false
 	}
 	defer k.Close()
+	if _, _, err = k.GetStringValue(runValue); err == nil {
+		return true
+	}
+	// A version before the rename registered the old value name; carry it over.
+	migrateAutorun()
 	_, _, err = k.GetStringValue(runValue)
 	return err == nil
+}
+
+// migrateAutorun copies the startup entry of older versions to the new value
+// name once. It never overwrites the new value and leaves the old one in place.
+func migrateAutorun() {
+	k, err := registry.OpenKey(registry.CURRENT_USER, runKeyPath, registry.QUERY_VALUE|registry.SET_VALUE)
+	if err != nil {
+		return
+	}
+	defer k.Close()
+	_, _ = migrate.CopyValueOnce(
+		func(n string) (string, bool) { v, _, err := k.GetStringValue(n); return v, err == nil },
+		func(n, v string) error { return k.SetStringValue(n, v) },
+		oldRunValue, runValue)
 }
 
 func (a *app) setAutorun(on bool) {
@@ -572,8 +603,10 @@ func (a *app) setAutorun(on bool) {
 		if exe, err := os.Executable(); err == nil {
 			_ = k.SetStringValue(runValue, `"`+exe+`"`)
 		}
+		_ = k.DeleteValue(oldRunValue)
 	} else {
 		_ = k.DeleteValue(runValue)
+		_ = k.DeleteValue(oldRunValue)
 	}
 }
 

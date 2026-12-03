@@ -78,7 +78,7 @@ Every release has a `SHA256SUMS.txt`. To check your download, run `Get-FileHash 
 - **No network code at all.** The exe makes no connections and sends nothing anywhere.
 - **No keyboard reading.** It asks Windows whether a mouse button is down (the left and right button only) and where the cursor is. It never asks about keyboard keys, never reads window contents, and never sees what you type.
 - **No screen capture.** It draws over the screen; it never reads the screen.
-- **One config file**, `%AppData%\Lumio\Ripple\config.json`, holding the style and size you picked.
+- **One config file**, `%AppData%\Ripple\config.json`, holding the style and size you picked.
 
 ## Why another click effect?
 
@@ -119,7 +119,7 @@ On Windows, `.\build.ps1` builds both architectures and a zip. `go run ./cmd/rip
 MIT, see [LICENSE](LICENSE). The effects are original, drawn in code by this project.
 
 <p align="center">
-  Made by <b>Lumio</b>: small, cute things for your desktop.<br>
+  Made by <b>Lumiocraft</b>: small, cute things for your desktop.<br>
   <a href="https://payhip.com/lumiodigitalshop">Payhip</a> &middot;
   <a href="https://www.redbubble.com/people/LumioDesignsCo/shop">Redbubble</a> &middot;
   <a href="https://ko-fi.com/lumiostudio">Ko-fi</a>
