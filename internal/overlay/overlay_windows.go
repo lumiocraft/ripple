@@ -364,7 +364,7 @@ func (a *app) init() error {
 
 	inst, _, _ := pGetModuleHandle.Call(0)
 	cur, _, _ := pLoadCursor.Call(0, 32649)
-	cls := u16("LumioRippleWindow")
+	cls := u16("RippleWindow")
 	wc := wndClassEx{
 		Size:      uint32(unsafe.Sizeof(wndClassEx{})),
 		WndProc:   syscall.NewCallback(wndProc),
@@ -646,7 +646,7 @@ func (a *app) showMenu() {
 		f |= mfChecked
 	}
 	add(menu, f, idAutorun, "Start with Windows")
-	add(menu, mfString, idGitHub, "Lumio on GitHub")
+	add(menu, mfString, idGitHub, "Lumiocraft on GitHub")
 	add(menu, mfSeparator, 0, "")
 	add(menu, mfString, idQuit, "Quit")
 
