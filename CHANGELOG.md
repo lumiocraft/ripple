@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.2 - 2026-12-03
+
+Release re-cut so the download file names match the product name. No code change from the previous version.
+
 ## 1.2.1 - 2026-12-01
 
 Colour patch. No new features; effects and click-through behaviour are unchanged.

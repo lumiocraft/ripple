@@ -55,7 +55,7 @@ Right-click the tray icon to switch style, change the size (Tiny / Small / Mediu
 
 ## Install
 
-1. Open the [latest release](../../releases/latest) and download `ripple-1.2.1-windows-amd64.zip` (`arm64` for Windows on ARM).
+1. Open the [latest release](../../releases/latest) and download `ripple-1.2.2-windows-amd64.zip` (`arm64` for Windows on ARM).
 2. Unzip it anywhere and double-click `ripple.exe`.
 3. Click something. A little icon appears in the tray.
 
@@ -63,7 +63,7 @@ No installer, no admin rights, no background service, no account. Delete the fol
 
 > Windows SmartScreen may say "Windows protected your PC" because the file is new and not code-signed (signing costs money this project does not have). Choose **More info**, then **Run anyway**. You can also [build it yourself](#build-it-yourself) and read every line first.
 
-Every release has a `SHA256SUMS.txt`. To check your download, run `Get-FileHash ripple-1.2.1-windows-amd64.zip` in PowerShell and compare it with the matching line.
+Every release has a `SHA256SUMS.txt`. To check your download, run `Get-FileHash ripple-1.2.2-windows-amd64.zip` in PowerShell and compare it with the matching line.
 
 ## Use
 
